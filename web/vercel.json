@@ -1,1 +1,1 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","buildCommand":"next build --webpack"}
+{"$schema":"https://openapi.vercel.sh/vercel.json","buildCommand":"next build --webpack","installCommand":"cd .. && pnpm install"}
