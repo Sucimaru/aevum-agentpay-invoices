@@ -39,7 +39,7 @@ const cap = 5_000_000n; // 5 tUSD8
     address: invoicePay,
     abi: invoicePayAbi,
     functionName: "authorizeAgent",
-    args: [agent.address, merchant.address, cap, Number(expiry)],
+    args: [agent.address, merchant.address, cap, expiry],
     type: "legacy",
   });
   const receipt = await client.waitForTransactionReceipt({ hash });
